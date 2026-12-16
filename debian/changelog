@@ -1,13 +1,6 @@
-ros-jazzy-dmabuf-transport (1.1.1) noble; urgency=high
+ros-lyrical-dmabuf-transport (1.1.1resolute) resolute; urgency=high
 
- * Debian package for dmabuf_transport (1.1.1)
+ * Debian package for dmabuf_transport (1.1.1 resolute)
 
  -- Peng Wang <penwang@qti.qualcomm.com>  Wed, 16 Dec 2026 02:29:27 -0000
-
-ros-jazzy-dmabuf-transport (1.1.0) noble; urgency=high
-
- * Debian package for dmabuf_transport (1.1.0)
-
- -- Peng Wang <penwang@qti.qualcomm.com>  Thu, 03 Jul 2025 03:08:18 -0000
-
 

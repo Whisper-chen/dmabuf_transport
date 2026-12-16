@@ -1,12 +1,12 @@
-Source: ros-jazzy-dmabuf-transport
+Source: ros-lyrical-dmabuf-transport
 Section: misc
 Priority: optional
 Maintainer: Peng Wang <penwang@qti.qualcomm.com>
-Build-Depends: debhelper-compat (= 13), ros-jazzy-ament-cmake-auto, ros-jazzy-ament-cmake-gtest <!nocheck>, ros-jazzy-ament-lint-auto <!nocheck>, ros-jazzy-ament-lint-common <!nocheck>, ros-jazzy-lib-mem-dmabuf, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs
+Build-Depends: debhelper-compat (= 13), ros-lyrical-ament-cmake-auto, ros-lyrical-ament-cmake-gtest <!nocheck>, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-lib-mem-dmabuf, ros-lyrical-rclcpp, ros-lyrical-sensor-msgs
 Homepage: https://github.com/qualcomm-qrb-ros/dmabuf_transport
 Standards-Version: 3.9.2
 
-Package: ros-jazzy-dmabuf-transport
+Package: ros-lyrical-dmabuf-transport
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, ros-jazzy-lib-mem-dmabuf, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-lib-mem-dmabuf, ros-lyrical-rclcpp, ros-lyrical-sensor-msgs
 Description: Type Adaption with Linux dma-buf
